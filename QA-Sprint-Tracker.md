@@ -19,8 +19,8 @@ Strengthen real-world QA automation skills through structured, outcome-driven mo
 | Day | Module / Folder            | Description                                                      | Status       |
 |-----|----------------------------|------------------------------------------------------------------|--------------|
 | 1   | `📂 sql-testing/`          | Realistic SQL tables + validation queries                        | ✅ Done       |
-| 2   | `📂 docs/test-plan/`       | Manual test plan & test cases for OrangeHRM login                | ⬜ Not done   |
-| 3   | `📂 regression_suite/`     | Regression automation refactor                                   | ⬜ Not done   |
+| 2   | `📂 docs/test-plan/`       | Manual test plan & test cases for OrangeHRM login                | ✅ Done |
+| 3   | `📂 ../regression/`     | Regression automation refactor                                      | ✅ Done   |
 | 4   | `📂 performance/`          | Basic performance test using JMeter                              | ⬜ Not done   |
 | 5   | `📂 tdd-demo/`             | Password reset using TDD principles                              | ⬜ Not done   |
 | 6   | `📂 hybrid-approach/`      | Manual + automation hybrid flow                                  | ⬜ Not done   |
