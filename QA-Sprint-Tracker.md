@@ -10,7 +10,7 @@ Each day targets a core QA capability — including SQL, test planning, regressi
 Strengthen real-world QA automation skills through structured, outcome-driven modules with GitHub documentation.
 
 🗓️ **Sprint Window**: June 12–18, 2025  
-🏗️ **Current Status**: Day 2 of 6 • ✅ 1/8 Modules Completed
+🏗️ **Current Status**: Day 3 of 6 • ✅ 3/8 Modules Completed
 
 ---
 
